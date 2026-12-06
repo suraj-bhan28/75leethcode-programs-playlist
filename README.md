@@ -1,5 +1,61 @@
-# 75leethcode-programs-playlist
+#  75 LeetCode Programs Playlist (Python)
+
+A daily practice repository where I solve the **LeetCode 75 Study Plan** problems in Python. Every problem has my own solution, a breakdown of how I thought about it, complexity analysis, and other methods I can try.
+
+##  Goal
+- Solve **2 problems every day**
+- Understand the logic deeply, not just write the code
+- Build strong problem-solving and interview skills
+
+##  Repository Structure
+
+```
+75leethcode-programs-playlist/
+├── 01_1071_gcd_of_strings/
+│   ├── solution.py
+│   └── explanation.md
+├── 02_1768_merge_strings_alternately/
+│   ├── solution.py
+│   └── explanation.md
+├── 03_1431_kids_with_greatest_candies/
+│   ├── solution.py
+│   └── explanation.md
+└── README.md
+```
+
+Folder naming pattern: `<number>_<leetcode-id>_<problem_name>`
+
+##  What Each Explanation Contains
+1. Problem description
+2. How I thought about it
+3. My solution
+4. Breakdown of my code with dry runs
+5. Time and space complexity
+6. Other methods I can try
+7. What I learned
+
+##  Progress Tracker
+
 | # | LeetCode ID | Problem | Difficulty | Topic | Solution | Explanation |
 |---|-------------|---------|------------|-------|----------|-------------|
 | 1 | 1071 | Greatest Common Divisor of Strings | Easy | Math / String | [Code](01_1071_gcd_of_strings/solution.py) | [Notes](01_1071_gcd_of_strings/explanation.md) |
-| 2 | 1768 | Merge Strings Alternately | Easy | Two Pointers / String | [Code](02_1768_merge_strings_alternately/solution.py) |[Notes](02_1768_merge_strings_alternately/explanation.md)|
+| 2 | 1768 | Merge Strings Alternately | Easy | Two Pointers / String | [Code](02_1768_merge_strings_alternately/solution.py) | [Notes](02_1768_merge_strings_alternately/explanation.md) |
+| 3 | 1431 | Kids With the Greatest Number of Candies | Easy | Array | [Code](03_1431_kids_with_greatest_candies/solution.py) | [Notes](03_1431_kids_with_greatest_candies/explanation.md) |
+
+**Progress: 3 / 75** 
+
+## 🛠️ Language & Tools
+- Python 3
+- LeetCode
+- Git and VS Code
+
+##  Daily Routine
+1. Solve 2 problems
+2. Write the explanation (approach, complexity, other methods)
+3. Update the progress table
+4. Commit and push
+
+##  Connect
+Follow my journey: [suraj-bhan28](https://github.com/suraj-bhan28)
+
+ If this helps you, give the repo a star!

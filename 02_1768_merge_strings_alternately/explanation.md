@@ -2,7 +2,24 @@
 
 🔗 [LeetCode Link](https://leetcode.com/problems/merge-strings-alternately/)
 
-## 1. My Solution
+## 1. Problem Description
+
+I am given two strings `word1` and `word2`. I have to merge them by adding letters in alternating order, starting with `word1`. If one string is longer, I append its extra letters to the end. I return the merged string.
+
+- `"abc"`, `"pqr"` → `"apbqcr"`
+- `"ab"`, `"pqrs"` → `"apbqrs"`
+- `"abcd"`, `"pq"` → `"apbqcd"`
+
+Constraints: `1 <= word1.length, word2.length <= 100`, lowercase English letters only.
+
+## 2. How I Thought About It
+
+- I need to take one character from each word in turn, so I used **two pointers**, `i` for `word1` and `j` for `word2`.
+- I keep going while **both** words still have characters left.
+- When one word runs out, the rest of the other word just goes to the end. A slice like `word1[i:]` gives exactly that leftover, and if nothing is left it is an empty string, so no `if` check is needed.
+- I collected characters in a list and joined once at the end, because repeated string concatenation is slower in Python.
+
+## 3. My Solution
 
 ```python
 def mergeAlternately(word1: str, word2: str) -> str:
@@ -23,66 +40,44 @@ word2 = 'pqr'
 print(mergeAlternately(word1, word2))
 ```
 
-## 2. Breakdown
+## 4. Breakdown of My Code
 
-| Line | What it does |
-|------|--------------|
-| `i = 0`, `j = 0` | Two pointers, one for each word, both starting at the first character. |
-| `result = []` | A list to collect the output. Appending to a list and joining once at the end is faster than repeatedly doing `string + string`. |
-| `while i < len(word1) and j < len(word2)` | Keep going as long as **both** words still have characters left. |
-| `result.append(word1[i])`, `i += 1` | Take the next character from `word1`, then move its pointer forward. |
-| `result.append(word2[j])`, `j += 1` | Take the next character from `word2`, then move its pointer forward. |
-| `result.append(word1[i:])` | After the loop, add whatever is left of `word1` (an empty string if nothing is left). |
-| `result.append(word2[j:])` | Same for `word2`. Only one of these two leftovers can be non-empty. |
-| `return "".join(result)` | Joins all the pieces in the list into one final string. |
+| Line | What I did |
+|------|------------|
+| `i = 0`, `j = 0` | I started one pointer at the first character of each word. |
+| `result = []` | I made a list to collect the output. |
+| `while i < len(word1) and j < len(word2)` | I looped while both words still had characters. |
+| `result.append(word1[i])`, `i += 1` | I took the next character from `word1` and moved its pointer. |
+| `result.append(word2[j])`, `j += 1` | I did the same for `word2`. |
+| `result.append(word1[i:])` | After the loop, I added whatever was left of `word1`. |
+| `result.append(word2[j:])` | I did the same for `word2`. Only one of the two leftovers can be non-empty. |
+| `return "".join(result)` | I joined the pieces into the final string. |
 
 **Dry run 1 (equal length):** `word1 = "abc"`, `word2 = "pqr"`
-- `i=0, j=0`: add `a`, add `p` → `[a, p]`
-- `i=1, j=1`: add `b`, add `q` → `[a, p, b, q]`
-- `i=2, j=2`: add `c`, add `r` → `[a, p, b, q, c, r]`
-- Now `i=3, j=3`, loop ends. `word1[3:]` and `word2[3:]` are both `""`.
-- Result: `"apbqcr"`
-
-**Dry run 2 (word2 longer):** `word1 = "ab"`, `word2 = "pqrs"`
 - `i=0, j=0`: add `a`, `p`
 - `i=1, j=1`: add `b`, `q`
-- Now `i=2`, so the loop stops (word1 is finished).
+- `i=2, j=2`: add `c`, `r`
+- Leftovers are both `""`. Result: `"apbqcr"`
+
+**Dry run 2 (word2 longer):** `word1 = "ab"`, `word2 = "pqrs"`
+- Loop adds `a, p, b, q`, then stops because `i = 2`.
 - `word1[2:] = ""`, `word2[2:] = "rs"` → append `"rs"`
 - Result: `"apbqrs"`
 
 **Dry run 3 (word1 longer):** `word1 = "abcd"`, `word2 = "pq"`
 - Loop adds `a, p, b, q`, then stops because `j = 2`.
-- `word1[2:] = "cd"` is appended, `word2[2:] = ""`.
+- `word1[2:] = "cd"` is appended.
 - Result: `"apbqcd"`
-
-## 3. Problem Description
-
-You are given two strings `word1` and `word2`. Merge them by adding letters in alternating order, starting with `word1`. If one string is longer than the other, append the extra letters of the longer string to the end of the merged string. Return the merged string.
-
-- `"abc"`, `"pqr"` → `"apbqcr"`
-- `"ab"`, `"pqrs"` → `"apbqrs"`
-- `"abcd"`, `"pq"` → `"apbqcd"`
-
-Constraints: `1 <= word1.length, word2.length <= 100`, lowercase English letters only.
-
-## 4. Intuition
-
-- Think of it like zipping two sides of a jacket: take one tooth from each side, alternating, until one side runs out.
-- Use **two pointers**, one per string. Take one character from each in turn.
-- When the shorter string is exhausted, the rest of the longer string is simply copied to the end.
-- Slicing (`word1[i:]`) handles the leftover elegantly: if nothing is left, the slice is empty and adds nothing, so no `if` check is needed.
 
 ## 5. Complexity
 
-- **Time:** `O(n + m)`, where `n` and `m` are the lengths of the two words. Every character is visited and added exactly once.
+- **Time:** `O(n + m)`. I visit and add each character once.
 - **Space:** `O(n + m)` for the result list and the final string.
+- Using a list with `"".join()` keeps it linear, while `result += char` in a loop can be slower.
 
-Note: using a list and `"".join()` keeps this linear. Building the answer with `result += char` in a loop can be slower for large inputs because strings are immutable in Python.
-
-## 6. More Methods to Try
+## 6. Other Methods I Can Try
 
 **Method 2: `zip_longest`**
-
 ```python
 from itertools import zip_longest
 
@@ -90,10 +85,7 @@ def mergeAlternately(word1: str, word2: str) -> str:
     return "".join(a + b for a, b in zip_longest(word1, word2, fillvalue=""))
 ```
 
-`zip_longest` pairs characters and fills the missing ones with `""` when one word is shorter. Time `O(n + m)`, Space `O(n + m)`.
-
-**Method 3: Loop up to the longer length**
-
+**Method 3: One loop up to the longer length**
 ```python
 def mergeAlternately(word1: str, word2: str) -> str:
     result = []
@@ -105,10 +97,7 @@ def mergeAlternately(word1: str, word2: str) -> str:
     return "".join(result)
 ```
 
-Uses one index instead of two pointers. Time `O(n + m)`.
-
 **Method 4: `zip` + leftover slice**
-
 ```python
 def mergeAlternately(word1: str, word2: str) -> str:
     n = min(len(word1), len(word2))
@@ -116,25 +105,22 @@ def mergeAlternately(word1: str, word2: str) -> str:
     return merged + word1[n:] + word2[n:]
 ```
 
-`zip` stops at the shorter word automatically, then the leftover is added using slices. This is a compact version of your own approach.
-
-**Method 5: Two-pointer with `if/else` inside one loop**
-
+**Method 5: One loop that runs while either word has characters**
 ```python
-class Solution:
-    def mergeAlternately(self, word1: str, word2: str) -> str:
-        i=0
-        j=0
-        result=[]
-        while i<len(word1) and j<len(word2):
+def mergeAlternately(word1: str, word2: str) -> str:
+    i = j = 0
+    result = []
+    while i < len(word1) or j < len(word2):
+        if i < len(word1):
             result.append(word1[i])
-            i+=1
+            i += 1
+        if j < len(word2):
             result.append(word2[j])
-            j+=1
-        result.append(word1[i:])
-        result.append(word2[j:])
-        return "".join(result)
-
+            j += 1
+    return "".join(result)
 ```
 
-Runs while **either** word has characters left, so no leftover step is needed.
+## 7. What I Learned
+- Two pointers work well when I walk through two sequences together.
+- A slice past the end gives an empty string, so leftovers need no special check.
+- Build with a list and `"".join()` instead of repeated `+=`.
