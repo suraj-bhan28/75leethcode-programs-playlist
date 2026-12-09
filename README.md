@@ -23,6 +23,9 @@ A daily practice repository where I solve the **LeetCode 75 Study Plan** problem
 ├── 04_605_can_place_flowers/
 |   ├── solution.py
 │   └── explanation.md
+├── 05_345_reverse_vowels_of_a_string\
+|   ├── solution.py
+│   └── explanation.md
 |    
 └── README.md
 ```
@@ -46,8 +49,8 @@ Folder naming pattern: `<number>_<leetcode-id>_<problem_name>`
 | 2 | 1768 | Merge Strings Alternately | Easy | Two Pointers / String | [Code](02_1768_merge_strings_alternately/solution.py) | [Notes](02_1768_merge_strings_alternately/explanation.md) |
 | 3 | 1431 | Kids With the Greatest Number of Candies | Easy | Array | [Code](03_1431_kids_with_greatest_candies/solution.py) | [Notes](03_1431_kids_with_greatest_candies/explanation.md) |
 | 4 | 605 | Can Place Flowers | Easy | Array / Greedy | [Code](04_605_can_place_flowers/solution.py) | [Notes](04_605_can_place_flowers/explanation.md) |
-
-**Progress: 4 / 75** 
+| 5 | 345 | Reverse Vowels of a String | Easy | Two Pointers / String | [Code](05_345_reverse_vowels_of_a_string/solution.py) | [Notes](05_345_reverse_vowels_of_a_string/explanation.md) |
+**Progress: 5 / 75** 
 
 ## 🛠️ Language & Tools
 - Python 3
