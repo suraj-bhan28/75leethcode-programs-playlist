@@ -29,6 +29,12 @@ A daily practice repository where I solve the **LeetCode 75 Study Plan** problem
 ├── 06_151_reverse_words_in_a_string\
 |   ├── solution.py
 │   └── explanation.md
+├── 07_238_product_of_array_except_self\
+|   ├── solution.py
+│   └── explanation.md
+├── 08_334_increasing_triplet_subsequence\
+|   ├── solution.py
+│   └── explanation.md
 |    
 └── README.md
 ```
@@ -54,7 +60,9 @@ Folder naming pattern: `<number>_<leetcode-id>_<problem_name>`
 | 4 | 605 | Can Place Flowers | Easy | Array / Greedy | [Code](04_605_can_place_flowers/solution.py) | [Notes](04_605_can_place_flowers/explanation.md) |
 | 5 | 345 | Reverse Vowels of a String | Easy | Two Pointers / String | [Code](05_345_reverse_vowels_of_a_string/solution.py) | [Notes](05_345_reverse_vowels_of_a_string/explanation.md) |
 | 6 | 151 | Reverse Words in a String | Medium | Two Pointers / String | [Code](06_151_reverse_words_in_a_string/solution.py) | [Notes](06_151_reverse_words_in_a_string/explanation.md) |
-**Progress: 6 / 75** 
+| 7 | 238 | Product of Array Except Self | Medium | Array / Prefix Sum | [Code](07_238_product_of_array_except_self/solution.py) | [Notes](07_238_product_of_array_except_self/explanation.md) |
+| 8 | 334 | Increasing Triplet Subsequence | Medium | Array / Greedy | [Code](08_334_increasing_triplet_subsequence/solution.py) | [Notes](08_334_increasing_triplet_subsequence/explanation.md) |
+**Progress: 8 / 75** 
 
 ## 🛠️ Language & Tools
 - Python 3
