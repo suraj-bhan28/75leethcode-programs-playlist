@@ -41,6 +41,12 @@ A daily practice repository where I solve the **LeetCode 75 Study Plan** problem
 ├── 10_283_move_zeroes\
 |   ├── solution.py
 │   └── explanation.md
+├── 11_392_is_subsequence\
+|   ├── solution.py
+│   └── explanation.md
+├── 12_11_container_with_most_water\
+|   ├── solution.py
+│   └── explanation.md
 |    
 └── README.md
 ```
@@ -70,7 +76,10 @@ Folder naming pattern: `<number>_<leetcode-id>_<problem_name>`
 | 8 | 334 | Increasing Triplet Subsequence | Medium | Array / Greedy | [Code](08_334_increasing_triplet_subsequence/solution.py) | [Notes](08_334_increasing_triplet_subsequence/explanation.md) |
 | 9 | 443 | String Compression | Medium | Two Pointers / String | [Code](09_443_string_compression/solution.py) | [Notes](09_443_string_compression/explanation.md) |
 | 10 | 283 | Move Zeroes | Easy | Two Pointers / Array | [Code](10_283_move_zeroes/solution.py) | [Notes](10_283_move_zeroes/explanation.md) |
-**Progress: 10 / 75** 
+| 11 | 392 | Is Subsequence | Easy | Two Pointers / String | [Code](11_392_is_subsequence/solution.py) | [Notes](11_392_is_subsequence/explanation.md) |
+| 12 | 11 | Container With Most Water | Medium | Two Pointers / Greedy | [Code](12_11_container_with_most_water/solution.py) | [Notes](12_11_container_with_most_water/explanation.md) |
+
+**Progress: 12 / 75** 
 
 ## 🛠️ Language & Tools
 - Python 3
