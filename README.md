@@ -38,6 +38,9 @@ A daily practice repository where I solve the **LeetCode 75 Study Plan** problem
 ├── 09_443_string_compression\
 |   ├── solution.py
 │   └── explanation.md
+├── 10_283_move_zeroes\
+|   ├── solution.py
+│   └── explanation.md
 |    
 └── README.md
 ```
@@ -66,7 +69,8 @@ Folder naming pattern: `<number>_<leetcode-id>_<problem_name>`
 | 7 | 238 | Product of Array Except Self | Medium | Array / Prefix Sum | [Code](07_238_product_of_array_except_self/solution.py) | [Notes](07_238_product_of_array_except_self/explanation.md) |
 | 8 | 334 | Increasing Triplet Subsequence | Medium | Array / Greedy | [Code](08_334_increasing_triplet_subsequence/solution.py) | [Notes](08_334_increasing_triplet_subsequence/explanation.md) |
 | 9 | 443 | String Compression | Medium | Two Pointers / String | [Code](09_443_string_compression/solution.py) | [Notes](09_443_string_compression/explanation.md) |
-**Progress: 9 / 75** 
+| 10 | 283 | Move Zeroes | Easy | Two Pointers / Array | [Code](10_283_move_zeroes/solution.py) | [Notes](10_283_move_zeroes/explanation.md) |
+**Progress: 10 / 75** 
 
 ## 🛠️ Language & Tools
 - Python 3
