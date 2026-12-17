@@ -35,6 +35,9 @@ A daily practice repository where I solve the **LeetCode 75 Study Plan** problem
 ├── 08_334_increasing_triplet_subsequence\
 |   ├── solution.py
 │   └── explanation.md
+├── 09_443_string_compression\
+|   ├── solution.py
+│   └── explanation.md
 |    
 └── README.md
 ```
@@ -62,7 +65,8 @@ Folder naming pattern: `<number>_<leetcode-id>_<problem_name>`
 | 6 | 151 | Reverse Words in a String | Medium | Two Pointers / String | [Code](06_151_reverse_words_in_a_string/solution.py) | [Notes](06_151_reverse_words_in_a_string/explanation.md) |
 | 7 | 238 | Product of Array Except Self | Medium | Array / Prefix Sum | [Code](07_238_product_of_array_except_self/solution.py) | [Notes](07_238_product_of_array_except_self/explanation.md) |
 | 8 | 334 | Increasing Triplet Subsequence | Medium | Array / Greedy | [Code](08_334_increasing_triplet_subsequence/solution.py) | [Notes](08_334_increasing_triplet_subsequence/explanation.md) |
-**Progress: 8 / 75** 
+| 9 | 443 | String Compression | Medium | Two Pointers / String | [Code](09_443_string_compression/solution.py) | [Notes](09_443_string_compression/explanation.md) |
+**Progress: 9 / 75** 
 
 ## 🛠️ Language & Tools
 - Python 3
