@@ -17,37 +17,7 @@ A daily practice repository where I solve the **LeetCode 75 Study Plan** problem
 ├── 02_1768_merge_strings_alternately/
 │   ├── solution.py
 │   └── explanation.md
-├── 03_1431_kids_with_greatest_candies/
-│   ├── solution.py
-│   └── explanation.md
-├── 04_605_can_place_flowers/
-|   ├── solution.py
-│   └── explanation.md
-├── 05_345_reverse_vowels_of_a_string\
-|   ├── solution.py
-│   └── explanation.md
-├── 06_151_reverse_words_in_a_string\
-|   ├── solution.py
-│   └── explanation.md
-├── 07_238_product_of_array_except_self\
-|   ├── solution.py
-│   └── explanation.md
-├── 08_334_increasing_triplet_subsequence\
-|   ├── solution.py
-│   └── explanation.md
-├── 09_443_string_compression\
-|   ├── solution.py
-│   └── explanation.md
-├── 10_283_move_zeroes\
-|   ├── solution.py
-│   └── explanation.md
-├── 11_392_is_subsequence\
-|   ├── solution.py
-│   └── explanation.md
-├── 12_11_container_with_most_water\
-|   ├── solution.py
-│   └── explanation.md
-|    
+|    ....continue
 └── README.md
 ```
 
@@ -78,8 +48,10 @@ Folder naming pattern: `<number>_<leetcode-id>_<problem_name>`
 | 10 | 283 | Move Zeroes | Easy | Two Pointers / Array | [Code](10_283_move_zeroes/solution.py) | [Notes](10_283_move_zeroes/explanation.md) |
 | 11 | 392 | Is Subsequence | Easy | Two Pointers / String | [Code](11_392_is_subsequence/solution.py) | [Notes](11_392_is_subsequence/explanation.md) |
 | 12 | 11 | Container With Most Water | Medium | Two Pointers / Greedy | [Code](12_11_container_with_most_water/solution.py) | [Notes](12_11_container_with_most_water/explanation.md) |
+| 13 | 1679 | Max Number of K-Sum Pairs | Medium | Two Pointers / Sorting | [Code](13_1679_max_number_of_k_sum_pairs/solution.py) | [Notes](13_1679_max_number_of_k_sum_pairs/explanation.md) |
+| 14 | 643 | Maximum Average Subarray I | Easy | Sliding Window | [Code](14_643_maximum_average_subarray_i/solution.py) | [Notes](14_643_maximum_average_subarray_i/explanation.md) |
 
-**Progress: 12 / 75** 
+**Progress: 14 / 75** 
 
 ## 🛠️ Language & Tools
 - Python 3
