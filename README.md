@@ -50,8 +50,10 @@ Folder naming pattern: `<number>_<leetcode-id>_<problem_name>`
 | 12 | 11 | Container With Most Water | Medium | Two Pointers / Greedy | [Code](12_11_container_with_most_water/solution.py) | [Notes](12_11_container_with_most_water/explanation.md) |
 | 13 | 1679 | Max Number of K-Sum Pairs | Medium | Two Pointers / Sorting | [Code](13_1679_max_number_of_k_sum_pairs/solution.py) | [Notes](13_1679_max_number_of_k_sum_pairs/explanation.md) |
 | 14 | 643 | Maximum Average Subarray I | Easy | Sliding Window | [Code](14_643_maximum_average_subarray_i/solution.py) | [Notes](14_643_maximum_average_subarray_i/explanation.md) |
+| 15 | 1456 | Maximum Number of Vowels in a Substring of Given Length | Medium | Sliding Window | [Code](15_1456_max_vowels_in_substring_of_length_k/solution.py) | [Notes](15_1456_max_vowels_in_substring_of_length_k/explanation.md) |
+| 16 | 1004 | Max Consecutive Ones III | Medium | Sliding Window | [Code](16_1004_max_consecutive_ones_iii/solution.py) | [Notes](16_1004_max_consecutive_ones_iii/explanation.md) |
 
-**Progress: 14 / 75** 
+**Progress: 16 / 75** 
 
 ## 🛠️ Language & Tools
 - Python 3
